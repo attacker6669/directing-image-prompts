@@ -1,0 +1,9 @@
+[Photoreal / cinematic / concept art] scene of [large subject] in [environment].
+Visual thesis: [awe / threat / human smallness / discovery / isolation].
+Camera: [low/high/eye-level], [lens behavior], [shot scale], focus on [primary target].
+Composition: [large subject] occupies [frame ratio / location]; [scale anchor] appears [foreground/bottom/side].
+Subject: [form/silhouette], [material/texture], [action], [what remains hidden].
+Environment: [location/weather/atmosphere], [horizon/sky/ground visibility], [important absences].
+Lighting: [source direction], [scattering], [rim light], [exposure/bloom/shadow behavior].
+Color and finish: [palette], [saturation/contrast], [grain/render style].
+Negative: [wrong scale, full body visible if unwanted, extra subjects, buildings, sky, logo, cartoon style].

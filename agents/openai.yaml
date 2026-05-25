@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image Prompt Director"
+  short_description: "导演式图片提示词规范、审计脚本、平台适配和模板工具包"
+  default_prompt: "Use $directing-image-prompts to write, audit, lint, or adapt an image-generation prompt with the bundled references and templates."

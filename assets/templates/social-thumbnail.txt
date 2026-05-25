@@ -1,0 +1,7 @@
+[Platform] thumbnail, [aspect ratio], designed for instant readability at small size.
+Focal subject: [single main subject], occupying [frame ratio], placed [center/left/right].
+Expression/action/symbol: [high-readability visual hook].
+Background: [simple high-contrast background], [minimal clutter].
+Text: [exact short text in quotes, or no text], placed [location], large and legible.
+Lighting and color: [bold contrast], [limited palette].
+Negative: [tiny subject, busy background, small text, extra objects, logo, watermark].

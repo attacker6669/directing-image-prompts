@@ -1,0 +1,8 @@
+[Commercial / editorial / realistic] product photograph of [product], [material, shape, color, finish].
+Camera: [front / 3-quarter / top-down], [lens], [crop], product occupies [frame ratio].
+Composition: product placed [center / left / right], [negative space for text], [surface and background].
+Material details: [label, cap, texture, reflection, transparency, edges].
+Lighting: [key light direction], [softbox / window / hard light], [rim light], [shadow/reflection].
+Color and finish: [palette], [commercial cleanliness / natural realism].
+Constraints: [readable label if any, exact text if any, brand-safe requirements].
+Negative: [warped geometry, clutter, hands, extra products, unreadable label, text, logo].

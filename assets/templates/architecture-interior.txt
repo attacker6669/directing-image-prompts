@@ -1,0 +1,8 @@
+[Architectural / interior] image of [space/building], [design style].
+Camera: [height], [lens], [view direction], [crop].
+Composition: [foreground], [midground], [background], [depth path].
+Materials: [walls/floor/furniture/glass/metal/wood/stone], [surface finish].
+Lighting: [natural/artificial source], [time of day], [shadow/reflection behavior].
+Human-use cues: [scale anchor / furniture / activity], [optional people].
+Color and finish: [palette], [real estate / editorial / concept style].
+Negative: [impossible geometry, warped perspective, clutter, extra doors/windows, logo, text].

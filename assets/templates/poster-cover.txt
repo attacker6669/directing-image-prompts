@@ -1,0 +1,9 @@
+[Poster / book cover / key art], [aspect ratio].
+Central idea: [symbol / hero subject / story conflict].
+Composition: [title-safe area], [main subject placement], [negative space], [value hierarchy].
+Subject: [silhouette], [pose/action], [material/costume/prop].
+Background: [environment], [simple large shapes], [what must be absent].
+Lighting: [backlight / side light / graphic light], [contrast].
+Color and finish: [limited palette], [grain/print/illustration style].
+Text: [exact text in quotes, or "no text"] placed [location], [typography style].
+Negative: [busy detail, extra characters, unreadable text, logo, watermark].

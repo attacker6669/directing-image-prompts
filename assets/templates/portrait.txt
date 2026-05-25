@@ -1,0 +1,8 @@
+[Medium / realism level] portrait of [person or character identity], [role / age range / distinguishing traits].
+Camera: [eye-level / low-angle / high-angle], [lens], [crop], focus on [eyes / face / gesture].
+Pose and expression: [pose], [expression], [relationship to camera].
+Clothing and materials: [fabric / armor / accessories / surface details].
+Environment: [background], [depth separation], [important absences].
+Lighting: [source direction], [quality], [rim/bounce/shadow behavior].
+Color and finish: [palette], [contrast], [grain/style].
+Negative: [extra people, distorted face, extra fingers, logo, text, unwanted style].
