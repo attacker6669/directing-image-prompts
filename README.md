@@ -7,6 +7,10 @@
 
 `directing-image-prompts` is a Codex skill for writing, auditing, and adapting AI image-generation prompts with director-level visual control. It turns vague ideas like "cinematic," "terrifying," "premium," or "epic" into concrete camera, composition, scale, material, lighting, color, and platform constraints.
 
+## Style Showcase
+
+![Photoreal cinematic desert sandworm scene generated from a directed prompt](./assets/style-showcase-sandworm.png)
+
 ## Why This Skill Exists
 
 Most weak image prompts fail because they stack adjectives instead of directing the image. This skill uses a visual-causality workflow:
@@ -40,6 +44,7 @@ directing-image-prompts/
   agents/
     openai.yaml
   assets/
+    style-showcase-sandworm.png
     templates/
       architecture-interior.txt
       cinematic-scale.txt

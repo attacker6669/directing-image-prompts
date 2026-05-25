@@ -7,6 +7,10 @@
 
 `directing-image-prompts` 是一个 Codex skill，用于以导演级视觉控制来撰写、审查和改写 AI 图像生成提示词。它会把“电影感”“恐怖”“高级”“史诗感”这类模糊想法，转化为具体的镜头、构图、尺度、材质、光照、色彩和平台约束。
 
+## 风格展示
+
+![由导演式提示词生成的写实电影感沙漠沙虫场景](./assets/style-showcase-sandworm.png)
+
 ## 为什么需要这个 Skill
 
 许多弱提示词的问题在于堆叠形容词，而不是在“导演”画面。这个 skill 使用一种视觉因果工作流：
@@ -40,6 +44,7 @@ directing-image-prompts/
   agents/
     openai.yaml
   assets/
+    style-showcase-sandworm.png
     templates/
       architecture-interior.txt
       cinematic-scale.txt
