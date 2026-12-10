@@ -1,6 +1,6 @@
 ---
 name: directing-image-prompts
-description: Use when composing, revising, auditing, translating, or adapting AI image-generation prompts, AI绘图提示词, Midjourney, Stable Diffusion, SDXL, Flux, DALL-E, OpenAI image models, Leonardo, product photos, portraits, posters, thumbnails, reference-image edits, or image prompt quality checks.
+description: Use when composing, revising, auditing, translating, or adapting English, Chinese, or mixed-language AI image-generation prompts, AI绘图提示词, 中英文绘图提示词检查, Midjourney, Stable Diffusion, SDXL, Flux, DALL-E, OpenAI image models, Leonardo, product photos, portraits, posters, thumbnails, reference-image edits, or image prompt quality checks.
 ---
 
 # Directing Image Prompts
@@ -65,7 +65,13 @@ JSON output:
 python scripts/prompt_lint.py --text "<prompt>" --platform portable --json
 ```
 
-The linter checks camera, composition, scale, material, environment, lighting, color/finish, negatives, and common contradictions. It is a guardrail, not a taste judge.
+Check English, Simplified Chinese, or mixed prompts directly, without translating first. For example, audit this game concept prompt with a Chinese negative block.
+
+```bash
+python -X utf8 scripts/prompt_lint.py --text "游戏概念图，采用35mm俯拍，车辆居中占画面60%，磨砂金属，森林薄雾，侧逆光，冷色调。负面提示词：水印、乱码" --platform sdxl --json
+```
+
+The linter checks camera, composition, scale, material, environment, lighting, color/finish, negatives, and common contradictions. Treat `负面提示词：`, `反向提示词：`, `Negative:`, and `--no` as exclusions. Put them last or start the next positive block with `正向提示词：` or `Positive:`. Keep JSON keys and conflict labels in English. Explain missing controls and conflicts in the user's language. Verify each warning in context because the checks use keywords.
 
 ### Template Helper
 

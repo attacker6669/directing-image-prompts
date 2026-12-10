@@ -94,6 +94,14 @@ Run the prompt linter:
 python scripts/prompt_lint.py --text "Photoreal product photo, 85mm lens, centered composition..." --platform portable
 ```
 
+Audit an English, Simplified Chinese, or mixed prompt directly. Chinese and English terms can appear side by side, as in `采用35mm俯拍`. The report keeps the same English field names and conflict labels.
+
+```bash
+python -X utf8 scripts/prompt_lint.py --text "游戏概念图，采用35mm俯拍，车辆居中占画面60%，磨砂金属，森林薄雾，侧逆光，冷色调。负面提示词：水印、乱码" --platform sdxl --json
+```
+
+List exclusions last using `Negative:`, `负面提示词：`, or `--no`. An excluded term such as `telephoto` does not conflict with a requested wide-angle view or earn camera credit on its own.
+
 Emit JSON:
 
 ```bash

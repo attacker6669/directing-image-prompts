@@ -94,6 +94,14 @@ Use $directing-image-prompts to rewrite this product image prompt for Midjourney
 python scripts/prompt_lint.py --text "Photoreal product photo, 85mm lens, centered composition..." --platform portable
 ```
 
+可以直接检查中文、英文和中英混写的提示词，像“采用35mm俯拍”这样连写也能识别。JSON 字段和冲突标签沿用英文。
+
+```bash
+python -X utf8 scripts/prompt_lint.py --text "游戏概念图，采用35mm俯拍，车辆居中占画面60%，磨砂金属，森林薄雾，侧逆光，冷色调。负面提示词：水印、乱码" --platform sdxl --json
+```
+
+把排除项放在末尾，用 `负面提示词：`、`Negative:` 或 `--no` 引出。比如“广角拍摄，负面提示词：长焦”不会触发镜头冲突，单独在负面清单中写“长焦”也不会得到镜头分。
+
 输出 JSON：
 
 ```bash
